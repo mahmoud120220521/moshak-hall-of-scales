@@ -1,0 +1,18 @@
+# third-party videos and personal notes: not ours to publish
+01-references/
+# heavy Blender working files (the scripts that build the models are kept)
+*.blend
+*.blend1
+# renders and concept pictures
+02-concept/
+# builds go on the Releases page instead
+06-builds/
+# Unity generated
+04-unity/Moshak/Library/
+04-unity/Moshak/Temp/
+04-unity/Moshak/Obj/
+04-unity/Moshak/Logs/
+04-unity/Moshak/UserSettings/
+04-unity/Moshak/Build/
+*.csproj
+*.sln
